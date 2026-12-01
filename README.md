@@ -19,10 +19,10 @@
 
 ---
 
-## `> whoami`
+## `> Profile`
 
 ```bash
-rk24@indonesia:~$ cat profile.txt
+
 
  ┌─ NAME        : RK24
  ├─ BACKGROUND  : Computer & Network Engineering (TKJ)
@@ -31,14 +31,14 @@ rk24@indonesia:~$ cat profile.txt
  ├─ EXPERIENCE  : IT Support Intern @ PUSTEKINFO DPR RI
  └─ MISSION     : Network Engineer & Cybersecurity Specialist
 
-rk24@indonesia:~$ _
+
 ```
 
 Hello! I'm **RK24** — a Computer and Network Engineering graduate passionate about technology, computer networking, IT infrastructure, and cybersecurity. I like building things that connect, and learning how to keep them secure.
 
 ---
 
-## `> ls ./skills`
+## `> skills`
 
 <table>
 <tr>
@@ -70,7 +70,7 @@ Hello! I'm **RK24** — a Computer and Network Engineering graduate passionate a
 
 ---
 
-## `> cd ./projects`
+## `projects`
 
 <table>
 <tr>
@@ -105,7 +105,7 @@ Networking experiments, infrastructure configuration, and troubleshooting.
 
 ---
 
-## `> history | grep experience`
+## `history`
 
 ```text
   2024 ─────●───────────────────────────────────────▶ now
@@ -126,7 +126,7 @@ Networking experiments, infrastructure configuration, and troubleshooting.
 
 ---
 
-## `> ./stats.sh`
+## `stats`
 
 <div align="center">
 
@@ -139,21 +139,9 @@ Networking experiments, infrastructure configuration, and troubleshooting.
 
 </div>
 
-### 📈 Contribution Activity
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ramakhesa&bg_color=0D1117&color=00C853&line=00C853&point=FFFFFF&area=true&hide_border=true" width="100%" />
-</div>
-
-### 🏆 Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=ramakhesa&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" />
-</div>
-
 ---
 
-## `> connect --me`
+## `connect `
 
 <p align="center">
   <a href="https://github.com/ramakhesa"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
