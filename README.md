@@ -130,11 +130,6 @@ Networking experiments, infrastructure configuration, and troubleshooting.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ramakhesa&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=00C853&icon_color=00C853&text_color=C9D1D9&ring_color=00C853" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramakhesa&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=00C853&text_color=C9D1D9" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=ramakhesa&theme=dark&hide_border=true&background=0D1117&ring=00C853&fire=00C853&currStreakLabel=00C853" />
 
 </div>
