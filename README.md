@@ -70,7 +70,7 @@ Hello! I'm **RK24** — a Computer and Network Engineering graduate passionate a
 
 ---
 
-## `projects`
+## `> projects`
 
 <table>
 <tr>
@@ -105,7 +105,7 @@ Networking experiments, infrastructure configuration, and troubleshooting.
 
 ---
 
-## `history`
+## `> history`
 
 ```text
   2024 ─────●───────────────────────────────────────▶ now
@@ -126,7 +126,7 @@ Networking experiments, infrastructure configuration, and troubleshooting.
 
 ---
 
-## `stats`
+## `> stats`
 
 <div align="center">
 
@@ -152,11 +152,6 @@ Networking experiments, infrastructure configuration, and troubleshooting.
 
 <div align="center">
 
-```text
-┌──────────────────────────────────────┐
-│  > Code. Connect. Secure. Innovate.  │
-└──────────────────────────────────────┘
-```
 
 Thanks for visiting my GitHub profile! 🚀
 
