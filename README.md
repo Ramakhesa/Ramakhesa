@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/header.gif" alt="RK24 - Computer & Network Engineering" width="100%" />
+<img src="https://raw.githubusercontent.com/ramakhesa/ramakhesa/main/assets/header.svg" alt="RK24 - Computer & Network Engineering" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2800&pause=900&color=00C853&center=true&vCenter=true&width=560&lines=%3E+ping+future+--career+network-engineer;%3E+nmap+-sV+--learn+cybersecurity;%3E+ssh+root%40infrastructure;%3E+git+commit+-m+%22keep+learning%22" alt="typing" />
@@ -130,17 +130,25 @@ Networking experiments, infrastructure configuration, and troubleshooting.
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/ramakhesa?label=Followers&style=flat-square&color=00C853&labelColor=0D1117" />
-<img src="https://img.shields.io/github/last-commit/ramakhesa/ramakhesa?label=Last%20Commit&style=flat-square&color=00C853&labelColor=0D1117" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ramakhesa&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=00C853&icon_color=00C853&text_color=C9D1D9&ring_color=00C853" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramakhesa&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=00C853&text_color=C9D1D9" />
 
-<br/><br/>
+<br/>
 
-<img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="49%" />
-<img src="profile-summary-card-output/github_dark/3-stats.svg" width="49%" />
+<img src="https://streak-stats.demolab.com?user=ramakhesa&theme=dark&hide_border=true&background=0D1117&ring=00C853&fire=00C853&currStreakLabel=00C853" />
 
-<img src="profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" />
-<img src="profile-summary-card-output/github_dark/4-productive-time.svg" width="49%" />
+</div>
 
+### 📈 Contribution Activity
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ramakhesa&bg_color=0D1117&color=00C853&line=00C853&point=FFFFFF&area=true&hide_border=true" width="100%" />
+</div>
+
+### 🏆 Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=ramakhesa&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" />
 </div>
 
 ---
